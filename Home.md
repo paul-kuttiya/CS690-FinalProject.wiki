@@ -1,4 +1,4 @@
-Welcome to the Gift Tracker Wiki!
+# Welcome to the Gift Tracker Wiki!
 
 ## Project Scenario: A Day in the Life of Oliver
 
