@@ -22,7 +22,7 @@ At home, Oliver rifters through an old notebook, hoping to find organized gift i
 Oliver needs a solution that:
 - **Centralizes Gift Ideas:** Provides a single, easy-to-access location to record, edit, and review gift ideas through a command line interface.
 - **Simulates Last-Minute Purchases:** Allows him to simulate a gift card purchase process.
-- **Tracks Spending:** Enables him to view simulated past gift spending and basic trend analysis—all handled in-memory.
+- **Tracks Spending:** Enables him to view simulated past gift spending and basic trend analysis—all persisted to a text file acting as a simple database.
 - **Enhances Organization:** Improves upon traditional methods (e.g., sticky notes, scattered phone notes) with a simple and intuitive interface.
 - **Ensures Reliability:** Delivers responsive performance and reliable behavior within the constraints of a school project environment.
 
@@ -39,7 +39,7 @@ Allow users to create, update, delete, and search for gift ideas using command l
 
 **Non-functional Requirements:**
 - [NFR1: Intuitive and Accessible Interface](../issues/4)
-- [NFR2: Ephemeral In-Memory Data Handling (No Persistence)](../issues/5)
+- [NFR2: Persistent Text File Data Handling](../issues/5)
 - [NFR3: Fast and Responsive Operations](../issues/6)
 
 ---
@@ -60,14 +60,14 @@ Allow users to simulate the process of purchasing a gift card using console prom
 
 ### UC3: Track Gift Budget and Spending History
 **Description:**  
-Provide tools for users to simulate the viewing and analysis of gift spending history, with all data handled in-memory during the session.
+Provide tools for users to simulate the viewing and analysis of gift spending history, with all data persisted to a text file during the session.
 
 **Functional Requirements:**
 - [FR6: Simulate Display of Transaction History](../issues/11)
 - [FR7: Simulate Analysis of Spending Trends and Provide Basic Budget Alerts](../issues/12)
 
 **Non-functional Requirements:**
-- [NFR6: Accurate In-Memory Data Handling](../issues/13)
+- [NFR6: Accurate Text File Data Handling](../issues/13)
 - [NFR7: Lightweight, Minimal Resource Consumption](../issues/14)
 
 ---
@@ -76,5 +76,5 @@ Provide tools for users to simulate the viewing and analysis of gift spending hi
 
 - **Coding Language:** The application is developed using **.NET version 8**.
 - **Interface:** The project is implemented as a **console-based application**.
-- **Storage:** All data is handled in-memory; no external database or file persistence is used.
+- **Storage:** All data is stored persistently in a text file acting as a simple database.
 - **Usability:** The solution should be easy to install and run from the command line, targeting a setup time of under 20 minutes for experienced users.
