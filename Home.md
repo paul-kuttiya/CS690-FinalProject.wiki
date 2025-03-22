@@ -22,7 +22,7 @@ At home, Oliver rifters through an old notebook, hoping to find organized gift i
 Oliver needs a solution that:
 - **Centralizes Gift Ideas:** Provides a single, easy-to-access location to record, edit, and review gift ideas through a command line interface.
 - **Simulates Last-Minute Purchases:** Allows him to simulate a gift card purchase process.
-- **Tracks Spending:** Enables him to view simulated past gift spending and basic trend analysis—all persisted to a text file acting as a simple database.
+- **Tracks Spending:** Enables him to view simulated past gift spending and basic trend analysis—all persisted to a text file or a csv file acting as a persistence storage.
 - **Enhances Organization:** Improves upon traditional methods (e.g., sticky notes, scattered phone notes) with a simple and intuitive interface.
 - **Ensures Reliability:** Delivers responsive performance and reliable behavior within the constraints of a school project environment.
 
