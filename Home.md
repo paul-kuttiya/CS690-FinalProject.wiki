@@ -3,7 +3,7 @@
 ## Project Scenario: A Day in the Life of Oliver
 
 **Morning**  
-Oliver is scrolling through social media while sipping his coffee. A notification pops up: “It’s Emma’s birthday today!” Panic sets in—he forgot to buy her gift. He quickly checks his phone and, through a simulated process, orders a gift card. “Not the most thoughtful gift,” he mutters, “but at least it’s done.”
+Oliver is scrolling through social media while sipping his coffee. A notification pops up: “It’s Emma’s birthday today!” Panic sets in and he forgot to buy her gift. He quickly checks his phone and, through a simulated process, orders a gift card. “Not the most thoughtful gift,” he mutters, “but at least it’s done.”
 
 **Late Morning**  
 At work, Oliver mentions the last-minute gift to his coworker Lisa. “I keep a running list of gift ideas for people,” Lisa explains. Oliver nods, realizing that his phone notes are cluttered and sticky notes rarely last.
@@ -22,7 +22,7 @@ At home, Oliver rifters through an old notebook, hoping to find organized gift i
 Oliver needs a solution that:
 - **Centralizes Gift Ideas:** Provides a single, easy-to-access location to record, edit, and review gift ideas through a command line interface.
 - **Simulates Last-Minute Purchases:** Allows him to simulate a gift card purchase process.
-- **Tracks Spending:** Enables him to view simulated past gift spending and basic trend analysis—all persisted to a text file or a csv file acting as a persistence storage.
+- **Tracks Spending:** Enables him to view simulated past gift spending and basic trend, analysis all persisted to a text file or a csv file acting as a persistence storage.
 - **Enhances Organization:** Improves upon traditional methods (e.g., sticky notes, scattered phone notes) with a simple and intuitive interface.
 - **Ensures Reliability:** Delivers responsive performance and reliable behavior within the constraints of a school project environment.
 
