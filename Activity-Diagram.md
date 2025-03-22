@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
     A[Start] --> B[Display "Gift Idea Management" Menu]
     B --> C[Show Options: Create, Edit/Delete, Search/Filter]
@@ -18,3 +19,4 @@ flowchart TD
     L --> Q
     N --> Q
     P --> Q
+```
