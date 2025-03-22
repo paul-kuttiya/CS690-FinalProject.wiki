@@ -1,3 +1,4 @@
+## UC1: Log and Manage Gift Ideas
 ```mermaid
 flowchart TD
     A[Start] --> B[Display Gift Idea Management Menu]
