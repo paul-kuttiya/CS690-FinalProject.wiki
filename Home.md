@@ -21,7 +21,6 @@ At home, Oliver rifters through an old notebook, hoping to find organized gift i
 
 Oliver needs a solution that:
 - **Centralizes Gift Ideas:** Provides a single, easy-to-access location to record, edit, and review gift ideas through a command line interface.
-- **Simulates Last-Minute Purchases:** Allows to simulate a gift card purchase process.
 - **Tracks Spending:** Enables to view simulated past gift spending and basic trend, analysis all persisted to a text file or a csv file acting as a persistence storage.
 - **Enhances Organization:** Improves upon traditional methods (e.g., sticky notes, scattered phone notes) with a simple and intuitive interface.
 - **Ensures Reliability:** Delivers responsive performance and reliable behavior within the constraints of a school project environment.
@@ -44,21 +43,7 @@ Allow users to create, update, delete, and search for gift ideas using command l
 
 ---
 
-### UC2: Simulate Gift Card Purchase
-**Description:**  
-Allow users to simulate the process of purchasing a gift card using console prompts, without actual integration to any external shopping app.
-
-**Functional Requirements:**
-- [FR4: Simulate Gift Card Purchase Process](../issues/7)
-- [FR5: Display Purchase Confirmation Message](../issues/8)
-
-**Non-functional Requirements:**
-- [NFR4: Consistent and Reliable Output](../issues/9)
-- [NFR5: Minimal Dependency on External Resources](../issues/10)
-
----
-
-### UC3: Track Gift Budget and Spending History
+### UC2: Track Gift Budget and Spending History
 **Description:**  
 Provide tools for users to simulate the viewing and analysis of gift spending history, with all data persisted to a text file during the session.
 

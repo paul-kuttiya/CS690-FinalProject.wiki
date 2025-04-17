@@ -21,20 +21,7 @@ flowchart TD
     N --> Q
     P --> Q
 ```
-
-## UC2: Simulate Gift Card Purchase
-```mermaid
-flowchart TD
-    A[Start] --> B[Display Gift Card Purchase Menu]
-    B --> C[User initiates purchase simulation]
-    C --> D[Prompt for simulated payment details]
-    D --> E[Simulate processing of gift card purchase]
-    E --> F[Generate simulated transaction details]
-    F --> G[Display purchase confirmation message]
-    G --> H[End]
-```
-
-## UC3: Track Gift Budget and Spending History
+## UC2: Track Gift Budget and Spending History
 ```mermaid
 flowchart TD
     A[Start] --> B[Display Spending History Menu]
