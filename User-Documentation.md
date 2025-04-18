@@ -1,4 +1,4 @@
-- **GiftTrackerApp** is a .NET CLI application for tracking gift ideas per user. It begins by letting you select an existing profile or create a new one (stored in `Data/<username>.txt`), then presents a simple menu for managing your ideas.
+**GiftTrackerApp** is a .NET CLI application for tracking gift ideas per user. It begins by letting you select an existing profile or create a new one (stored in `Data/<username>.txt`), then presents a simple menu for managing your ideas.
 
 ## Getting Started
 
