@@ -28,7 +28,8 @@ flowchart TD
     S --> T[ConsoleHelper: Display matching ideas]
     T --> Q
 ```
-## UC2: Track Gift and Spending History
+
+## UC2: Track Gift Spending History
 ```mermaid
 flowchart TD
     A([Start])
