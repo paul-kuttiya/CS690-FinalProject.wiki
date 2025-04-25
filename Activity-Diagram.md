@@ -3,17 +3,17 @@
 flowchart TD
     A([Start])
     A --> B[Program/Main ➔ ConsoleHelper: Display Gift Idea Management Menu]
-    B --> C[ConsoleHelper: Show options (Create, Edit/Delete, Search)]
+    B --> C["ConsoleHelper: Show options (Create, Edit or Delete, Search)"]
     C --> D{User selects option}
 
     D -- Create --> E[ConsoleHelper: Prompt for Title, Description, Notes, Recipient, Price]
-    E --> F[GiftIdeaService.Add(...)]
+    E --> F[GiftIdeaService.Add(...) ]
     F --> G[GiftIdeaRepository.SaveAll(allIdeas)]
     G --> Q([End])
 
-    D -- Edit/Delete --> H[GiftIdeaService.LoadAll()]
-    H --> I[ConsoleHelper: Display list & prompt select one]
-    I --> J[ConsoleHelper: Ask “Edit or Delete?”]
+    D -- Edit or Delete --> H[GiftIdeaService.LoadAll()]
+    H --> I[ConsoleHelper: Display list & prompt selection]
+    I --> J[ConsoleHelper: Ask \"Edit or Delete?\"]
     J --> K{Delete?}
     K -- Yes --> L[GiftIdeaService.Delete(id)]
     L --> M[GiftIdeaRepository.SaveAll(allIdeas)]
@@ -28,12 +28,12 @@ flowchart TD
     S --> T[ConsoleHelper: Display matching ideas]
     T --> Q
 ```
-## UC2: Track Gift Budget and Spending History
+## UC2: Track Gift and Spending History
 ```mermaid
 flowchart TD
     A([Start])
     A --> B[Program/Main ➔ ConsoleHelper: Display Spending History Menu]
-    B --> C[ConsoleHelper: Show options (View History, Analyze Trends)]
+    B --> C["ConsoleHelper: Show options (View History, Analyze Trends)"]
     C --> D{User selects option}
 
     D -- View History --> E[GiftIdeaService.GetTransactionHistory()]
@@ -43,7 +43,7 @@ flowchart TD
 
     D -- Analyze Trends --> H[GiftIdeaService.AnalyzeSpending()]
     H --> I[TransactionRepository.GetAll()]
-    I --> J[Service: Compute trends & budget alerts]
+    I --> J[GiftIdeaService: Compute trends & budget alerts]
     J --> K[ConsoleHelper: Display analysis & alerts]
     K --> Q
 ```
