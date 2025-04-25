@@ -1,47 +1,37 @@
 ```mermaid
 classDiagram
-    class GiftTracker {
-      +createGiftIdea(title: string, description: string)
-      +updateGiftIdea(id: string, title: string, description: string)
-      +deleteGiftIdea(id: string)
-      +searchGiftIdea(keyword: string): GiftIdea[]
-      +simulatePurchase(giftCardType: string): Transaction
-      +getTransactionHistory(): Transaction[]
-      +analyzeSpending(): BudgetAlert
+    %% Entry point
+    class Program {
+      +static void Main(string[] args)
     }
-    
+
+    %% Core domain model
     class GiftIdea {
-      +id: string
-      +title: string
-      +description: string
-      +createdAt: Date
-      +modifiedAt: Date
+      +string Id
+      +string Title
+      +string Description
+      +string Notes
+      +string Recipient
+      +decimal Price
+      +DateTime CreatedAt
+      +DateTime ModifiedAt
     }
-    
-    class Transaction {
-      +transactionId: string
-      +giftCardType: string
-      +amount: number
-      +timestamp: Date
+
+    %% Business logic / data access
+    class GiftIdeaService {
+      -string dataFolderPath
+      +GiftIdeaService(string dataFolderPath)
+      +List~GiftIdea~ LoadAll()
+      +GiftIdea Add(string title, string description, string notes, string recipient, decimal price)
+      +GiftIdea Update(string id, string title, string description, string notes, string recipient, decimal price)
+      +bool Delete(string id)
+      +List~GiftIdea~ Search(string keyword)
+      +void SaveAll(List~GiftIdea~ ideas)
     }
-    
-    class BudgetAlert {
-      +threshold: number
-      +alertMessage: string
-      +alertDate: Date
-    }
-    
-    class User {
-      +userId: string
-      +name: string
-      +email: string
-      +login(): boolean
-      +logout(): void
-    }
-    
-    GiftTracker --> "0..*" GiftIdea : manages
-    GiftTracker --> "0..*" Transaction : records
-    GiftTracker --> "0..1" BudgetAlert : generates
-    User --> GiftTracker : uses
+
+    %% Relationships
+    Program       --> GiftIdeaService : uses
+    GiftIdeaService --> GiftIdea        : manages
+```
 
 ```
