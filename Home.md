@@ -49,8 +49,8 @@ Allow users to create, update, delete, and search for gift ideas using command l
 Provide tools for users to simulate the viewing and analysis of gift spending history, with all data persisted to a text file during the session.
 
 **Functional Requirements:**
-- [FR6: Simulate Display of Transaction History](../issues/11)
-- [FR7: Summarize gift ideas and spending](../issues/21)
+- [FR4: Simulate Display of Transaction History](../issues/11)
+- [FR5: Summarize gift ideas and spending](../issues/21)
 
 **Non-functional Requirements:**
 - [NFR6: Accurate Text File Data Handling](../issues/13)
