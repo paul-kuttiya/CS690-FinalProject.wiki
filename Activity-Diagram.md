@@ -1,39 +1,49 @@
 ## UC1: Log and Manage Gift Ideas
 ```mermaid
 flowchart TD
-    A[Start] --> B[Display Gift Idea Management Menu]
-    B --> C[Show Options: Create, Edit/Delete, Search/Filter]
+    A([Start])
+    A --> B[Program/Main ➔ ConsoleHelper: Display Gift Idea Management Menu]
+    B --> C[ConsoleHelper: Show options (Create, Edit/Delete, Search)]
     C --> D{User selects option}
-    D -- Create Gift Idea --> E[Prompt for gift idea details]
-    E --> F[Store new gift idea in text file]
-    D -- Edit/Delete Gift Idea --> G[Retrieve gift ideas from text file]
-    G --> H[User selects an entry]
-    H --> I[Prompt for edit or delete]
-    I --> J{User chooses delete?}
-    J -- Yes --> K[Ask for confirmation]
-    K --> L[Delete the selected entry from text file]
-    J -- No --> M[Prompt for new details]
-    M --> N[Update the entry in text file]
-    D -- Search/Filter Gift Ideas --> O[Prompt for search keyword]
-    O --> P[Display matching gift ideas]
-    F --> Q[End]
-    L --> Q
-    N --> Q
+
+    D -- Create --> E[ConsoleHelper: Prompt for Title, Description, Notes, Recipient, Price]
+    E --> F[GiftIdeaService.Add(...)]
+    F --> G[GiftIdeaRepository.SaveAll(allIdeas)]
+    G --> Q([End])
+
+    D -- Edit/Delete --> H[GiftIdeaService.LoadAll()]
+    H --> I[ConsoleHelper: Display list & prompt select one]
+    I --> J[ConsoleHelper: Ask “Edit or Delete?”]
+    J --> K{Delete?}
+    K -- Yes --> L[GiftIdeaService.Delete(id)]
+    L --> M[GiftIdeaRepository.SaveAll(allIdeas)]
+    M --> Q
+    K -- No  --> N[ConsoleHelper: Prompt for updated fields]
+    N --> O[GiftIdeaService.Update(...)]
+    O --> P[GiftIdeaRepository.SaveAll(allIdeas)]
     P --> Q
+
+    D -- Search --> R[ConsoleHelper: Prompt for keyword]
+    R --> S[GiftIdeaService.Search(keyword)]
+    S --> T[ConsoleHelper: Display matching ideas]
+    T --> Q
 ```
 ## UC2: Track Gift Budget and Spending History
 ```mermaid
 flowchart TD
-    A[Start] --> B[Display Spending History Menu]
-    B --> C[Show Options: View Transaction History, Analyze Spending Trends]
+    A([Start])
+    A --> B[Program/Main ➔ ConsoleHelper: Display Spending History Menu]
+    B --> C[ConsoleHelper: Show options (View History, Analyze Trends)]
     C --> D{User selects option}
-    D -- View Transaction History --> E[Retrieve transaction history from text file]
-    E --> F[Display transaction details]
-    D -- Analyze Spending Trends --> G[Process text file data to identify trends]
-    G --> H[Generate basic budget alerts]
-    H --> I[Display analysis results and alerts]
-    F --> J[End]
-    I --> J[End]
+
+    D -- View History --> E[GiftIdeaService.GetTransactionHistory()]
+    E --> F[TransactionRepository.GetAll()]
+    F --> G[ConsoleHelper: Display transaction list]
+    G --> Q([End])
+
+    D -- Analyze Trends --> H[GiftIdeaService.AnalyzeSpending()]
+    H --> I[TransactionRepository.GetAll()]
+    I --> J[Service: Compute trends & budget alerts]
+    J --> K[ConsoleHelper: Display analysis & alerts]
+    K --> Q
 ```
-
-
