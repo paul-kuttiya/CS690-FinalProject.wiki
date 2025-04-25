@@ -1,14 +1,14 @@
-**GiftTrackerApp** is a .NET CLI application for tracking gift ideas per user. It begins by letting you select an existing profile or create a new one (stored in `Data/<username>.txt`), then presents a simple menu for managing your ideas.
+**GiftTrackerApp** is a .NET 8.0 CLI application for tracking gift ideas per user. On startup it creates a `Data` folder (if needed), then lets you select an existing profile or create a new one (stored as `Data/<username>.txt`). Once user is selected, you’re presented with a simple numbered menu for managing your ideas.
 
 ## Getting Started
 
-Follow the instructions at [Deployment](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/Deployment).
+Follow the instructions at [[Deployment](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/Deployment)](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/Deployment).
 
 ## User Profiles
 
-- On launch, you’ll see any existing users listed.  
-- Enter a number to pick one, or press Enter to create a new user by name.  
-- All gift ideas are saved in a file named after your profile.
+- At launch, any existing user files (`*.txt`) in `Data/` are listed by number.  
+- Enter the number to select a profile, or press **Enter** to create a new one.  
+- New profiles are saved to `Data/<username>.txt` (username is lower-cased).
 
 ## Main Menu
 
@@ -16,36 +16,48 @@ After signing in, you’ll see:
 
 ```
 --- Gift Tracker for <username> ---
-1. Add       
-2. Edit      
+1. Add
+2. Edit
 3. Delete
-4. Search    
-5. View All  
+4. Search
+5. View All
 6. Summary
 7. Quit
 ```
 
-Simply enter the number of the action you want to perform.
+Enter the number of the action you want to perform.
+
+> _All actions pause after completion—press any key to continue—then the console is cleared and the main menu is shown again._
 
 ## Features
-
 1. **Add**  
-   Prompt for Title, Description, Notes, Recipient, and Price; assigns a unique ID and timestamp.
+   - Prompts for **Title**, **Description**, **Notes**, **Gift For**, and **Price**.  
+   - Assigns a unique integer ID and timestamps, then saves to your profile file.  
+   - Press **Enter** on any prompt to retry or leave blank (for notes).
 
 2. **Edit**  
-   Enter an idea’s ID to view its details, then update any field.
+   - Prompts for an existing idea’s **ID**.  
+   - If found, displays current values and prompts for each field:  
+     - Press **Enter** to keep the existing value.  
+   - Saves updates back to your profile file.
 
 3. **Delete**  
-   Enter an idea’s ID to remove it immediately.
+   - Prompts for an idea’s **ID**.  
+   - Immediately removes that entry (no further confirmation) and updates the file.
 
 4. **Search**  
-   Enter a keyword to list all matching ideas.
+   - Prompts for a **keyword**.  
+   - Displays all ideas whose title, description, notes, or “Gift For” contain the keyword (case-insensitive).
 
 5. **View All**  
-   Lists every idea in your profile.
+   - Lists every saved gift idea for your profile.
 
 6. **Summary**  
-   Shows total count of ideas and the sum of their prices.
+   - Calculates and displays:  
+     - **Overall Count** of ideas  
+     - **Overall Total Price** of all ideas
 
 7. **Quit**  
-   Exit the application.
+   - Exits the application.
+
+---
