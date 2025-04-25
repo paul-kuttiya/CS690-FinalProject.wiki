@@ -33,14 +33,15 @@ Allow users to create, update, delete, and search for gift ideas using command l
 
 **Functional Requirements:**
 - [FR1: Create Gift Idea Entry](../issues/1)
-- [FR2: Edit or Delete Gift Idea Entry](../issues/2)
+- [FR2: Update or Delete Gift Idea Entry](../issues/2)
 - [FR3: Search/Filter Gift Ideas in Real-Time](../issues/3)
 
 **Non-functional Requirements:**
 - [NFR1: Intuitive and Accessible Interface](../issues/4)
 - [NFR2: Persistent Text File Data Handling](../issues/5)
 - [NFR3: Fast and Responsive Operations](../issues/6)
-
+- [NFR4: Consistent and Reliable Output](../issues/9)
+- [NFR5: Minimal Dependency on External Resources](../issues/10)
 ---
 
 ### UC2: Track Gift Budget and Spending History
@@ -49,7 +50,7 @@ Provide tools for users to simulate the viewing and analysis of gift spending hi
 
 **Functional Requirements:**
 - [FR6: Simulate Display of Transaction History](../issues/11)
-- [FR7: Simulate Analysis of Spending Trends and Provide Basic Budget Alerts](../issues/12)
+- [FR7: Summarize gift ideas and spending](../issues/21)
 
 **Non-functional Requirements:**
 - [NFR6: Accurate Text File Data Handling](../issues/13)
