@@ -99,7 +99,7 @@ To contribute:
 - Confirm that the correct .NET SDK version is installed.
 - Ensure that file and folder permissions allow write access.
 - Review console logs for nullability warnings or runtime errors.
-- If issues occur, create a new PR to resolve issues or create a reverted PR from a stable release to apply the fix.
+- If issues occur, create a new PR to resolve issues or create a reverted PR from a stable release to revert the changes.
 - Update internal documentation and changelog.
 
 ## Open Issues and Bug Reporting
