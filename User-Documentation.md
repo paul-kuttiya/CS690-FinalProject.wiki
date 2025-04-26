@@ -6,10 +6,10 @@ Follow the instructions at [Deployment](https://github.com/paul-kuttiya/CS690-Fi
 After navigate to the root folder; ie `GiftTrackerApp` and run the program with `dotnet GiftTrackerApp.dll`, user can use the listed feature below
 
 ## User Profiles
-- At launch, if no user available, the program will prompt to create a new user.
-- New profiles are saved to `Data/<username>.txt` (username is lower-cased).
+- At launch, if no users are available, the program will prompt you to create a new user.
+- New profiles are saved to Data/<username>.txt (where <username> is stored in lowercase).
 ![1](https://github.com/user-attachments/assets/2f66ff27-27bb-4e4f-9bc0-61193cde0455)
-- At launch if there are any existing users; they are listed by number, or press **Enter** to create a new one
+- If there are existing users, they will be listed by number at launch, or you can press `Enter` to create a new one.
 ![2](https://github.com/user-attachments/assets/a7ed4550-016e-4b42-93f6-464722a23c4d)
 ![3](https://github.com/user-attachments/assets/dc040238-882d-48cc-9ea3-f8059f248e0d)
 
