@@ -69,7 +69,7 @@ Mirrors the structure of the main project to provide targeted validation of each
 
 To contribute:
 
-1. Review the project guidelines, file organization, testing conventions from the above and (User Documentation)[https://github.com/paul-kuttiya/CS690-FinalProject/wiki/User-Documentation]
+1. Review the project guidelines, file organization, testing conventions from the above and [User Documentation](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/User-Documentation)
 2. Create a new feature branch from `main`:
    ```bash
    git checkout -b feature/your-feature
