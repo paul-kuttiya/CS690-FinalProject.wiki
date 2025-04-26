@@ -18,7 +18,7 @@ Stores all runtime user data. A `DataPlaceholder` subdirectory provides initial 
 
 **Helpers**
 
-The `GiftTrackerApp/Helpers` class centralizes methods for console interactions, facilitating consistent input reading, output formatting, and menu rendering throughout the application.
+The `GiftTrackerApp/Helpers` centralizes methods for console interactions, facilitating consistent input reading, output formatting, and menu rendering throughout the application.
 
 **Models**
 
