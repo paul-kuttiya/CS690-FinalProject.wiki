@@ -10,7 +10,6 @@ After navigate to the root folder; ie `GiftTrackerApp` and run the program with 
 - New profiles are saved to Data/<username>.txt (where <username> is stored in lowercase).
 ![1](https://github.com/user-attachments/assets/2f66ff27-27bb-4e4f-9bc0-61193cde0455)
 - If there are existing users, they will be listed by number at launch, or you can press `Enter` to create a new one.
-![2](https://github.com/user-attachments/assets/a7ed4550-016e-4b42-93f6-464722a23c4d)
 ![3](https://github.com/user-attachments/assets/dc040238-882d-48cc-9ea3-f8059f248e0d)
 
 ## Main Menu
