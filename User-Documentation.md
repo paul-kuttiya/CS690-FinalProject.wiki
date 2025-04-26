@@ -3,9 +3,11 @@
 ## Getting Started
 
 Follow the instructions at [Deployment](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/Deployment).
+After navigate to the root folder; ie `GiftTrackerApp` and run the program with `dotnet GiftTrackerApp.dll`, user can use the listed feature below
 
 ## User Profiles
-
+- At launch, if no user available, the program will prompt to create a new user.
+![1](https://github.com/user-attachments/assets/2f66ff27-27bb-4e4f-9bc0-61193cde0455)
 - At launch, any existing user files (`*.txt`) in `Data/` are listed by number.  
 - Enter the number to select a profile, or press **Enter** to create a new one.  
 - New profiles are saved to `Data/<username>.txt` (username is lower-cased).
