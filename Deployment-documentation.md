@@ -12,4 +12,4 @@
 - Navigate into the project folder until the file `GiftTrackerApp.dll` is visible in the root folder.
 - Run `dotnet GiftTrackerApp.dll`
 - At startup, follow the prompt. Please review user features at [User Documentation](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/User-Documentation)
-- Type `Quit` to exit the application.
+
