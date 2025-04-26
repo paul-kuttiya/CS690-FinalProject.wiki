@@ -35,32 +35,46 @@ Enter the number of the action you want to perform.
 ## Features
 1. **Add**  
    - Prompts for **Title**, **Description**, **Notes**, **Gift For**, and **Price**.  
-   - Assigns a unique integer ID and timestamps, then saves to your profile file.  
+   - Assigns an ID and timestamps, then saves to your profile file.  
    - Press **Enter** on any prompt to retry or leave blank (for notes).
+![5](https://github.com/user-attachments/assets/2374ca2c-7c57-47ba-b0cb-fe6328c2fc1a)
+
 
 2. **Edit**  
    - Prompts for an existing idea’s **ID**.  
    - If found, displays current values and prompts for each field:  
      - Press **Enter** to keep the existing value.  
    - Saves updates back to your profile file.
+![6](https://github.com/user-attachments/assets/ba4af90a-2a98-4eb8-876c-546bafff1575)
+![7](https://github.com/user-attachments/assets/96a518ff-afd7-4840-8bd7-8301edc1b772)
+
 
 3. **Delete**  
    - Prompts for an idea’s **ID**.  
    - Immediately removes that entry (no further confirmation) and updates the file.
+![14](https://github.com/user-attachments/assets/dc7ab1c8-d8b1-44bb-8699-c5763e36d864)
+![15](https://github.com/user-attachments/assets/1dc45387-490a-4a44-bf03-da7ff2a84727)
+
 
 4. **Search**  
    - Prompts for a **keyword**.  
    - Displays all ideas whose title, description, notes, or “Gift For” contain the keyword (case-insensitive).
+![8](https://github.com/user-attachments/assets/dcb8e9b4-a3cb-4989-84a2-ca4248ab4486)
+![9](https://github.com/user-attachments/assets/f3be0c46-f864-47be-9873-7abd967bac8b)
 
 5. **View All**  
    - Lists every saved gift idea for your profile.
+![10](https://github.com/user-attachments/assets/7940262a-41b8-4944-af0e-58d096669dda)
+![11](https://github.com/user-attachments/assets/a1474aa8-90d3-437e-9927-7df5950c1447)
 
 6. **Summary**  
    - Calculates and displays:  
      - **Overall Count** of ideas  
      - **Overall Total Price** of all ideas
+![12](https://github.com/user-attachments/assets/394369b5-07b6-4f28-8514-e663fe8c7870)
+![13](https://github.com/user-attachments/assets/a3a38164-f26f-407f-b0f3-d3081dab2155)
 
 7. **Quit**  
    - Exits the application.
-
+![16](https://github.com/user-attachments/assets/4ce6f622-271d-4ff3-8120-70d9ebc668a9)
 ---
