@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-Follow the instructions at [Deployment](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/Deployment).
+Follow the instructions at [Deployment](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/Deployment-documentation).
 After navigate to the root folder; ie `GiftTrackerApp` and run the program with `dotnet GiftTrackerApp.dll`, user can use the listed feature below.
 
 ## User Profiles
