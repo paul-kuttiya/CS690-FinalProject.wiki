@@ -7,7 +7,7 @@
 
 ## Getting Started
 
-- Navigate to the latest release at [release](https://github.com/paul-kuttiya/CS690-FinalProject/releases/download/2.14.0/GiftTrackerApp.zip) and download the file.
+- Navigate to the latest release at [release](https://github.com/paul-kuttiya/CS690-FinalProject/releases/download/2.16.0/GiftTrackerApp.zip) and download the file.
 - Unzip the file using a tool available on your operating system; eg on windows extract to `GiftTrackerApp`
 - Navigate into the project folder until the file GiftTrackerApp.dll is visible in the root folder.
 - Run `dotnet GiftTrackerApp.dll`
