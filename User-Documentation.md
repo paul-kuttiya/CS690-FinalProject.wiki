@@ -14,7 +14,7 @@ After navigate to the root folder; ie `GiftTrackerApp` and run the program with 
 
 ## Main Menu
 
-After signing in, you’ll see:
+After select the user, you’ll see:
 
 ```
 --- Gift Tracker for <username> ---
@@ -26,6 +26,7 @@ After signing in, you’ll see:
 6. Summary
 7. Quit
 ```
+![4](https://github.com/user-attachments/assets/20981019-01d9-4cdf-996d-898a6dd6b891)
 
 Enter the number of the action you want to perform.
 
