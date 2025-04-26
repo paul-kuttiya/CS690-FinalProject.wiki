@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-Follow the instructions at [Deployment](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/Deployment)](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/Deployment).
+Follow the instructions at [Deployment](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/Deployment).
 
 ## User Profiles
 
