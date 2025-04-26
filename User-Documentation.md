@@ -59,8 +59,8 @@ Enter the number of the action you want to perform.
 4. **Search**  
    - Prompts for a **keyword**.  
    - Displays all ideas whose title, description, notes, or “Gift For” contain the keyword (case-insensitive).
-![8](https://github.com/user-attachments/assets/dcb8e9b4-a3cb-4989-84a2-ca4248ab4486)
-![9](https://github.com/user-attachments/assets/f3be0c46-f864-47be-9873-7abd967bac8b)
+![17](https://github.com/user-attachments/assets/0430fda7-c025-4353-a303-58ff7640fafa)
+![18](https://github.com/user-attachments/assets/a0b93576-a405-40fe-b7e6-09ff67dcc654)
 
 5. **View All**  
    - Lists every saved gift idea for your profile.
