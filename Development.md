@@ -102,3 +102,19 @@ To contribute:
 - If issues occur, create a new PR to resolve issues or create a reverted PR from a stable release to apply the fix.
 - Update internal documentation and changelog.
 
+## Open Issues and Bug Reporting
+
+To monitor and report issues, please refer to the repository’s GitHub Issues page:
+
+1. Navigate to the **Issues** tab at `https://github.com/paul-kuttiya/CS690-FinalProject/issues`.
+2. Review existing open issues filtered by labels such as **bug**, **enhancement**, or **proposal**.
+3. To report a new bug or request a feature:
+   - Click **New Issue**.
+   - Select the appropriate **issue template** (e.g., Bug report or Feature request).
+   - Provide a clear title and detailed description, including:
+     - Steps to reproduce (for bugs).
+     - Expected versus actual behavior.
+     - Environment details (OS, .NET SDK version).
+     - Screenshots or logs, if applicable.
+4. Assign labels and link the issue to any relevant milestones or projects.
+5. Optionally, tag or mention reviewers for expedited triage.
