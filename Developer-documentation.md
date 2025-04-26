@@ -4,7 +4,7 @@
 - Requires .NET 6.0 SDK (or later), a command-line environment, and Git (if deploying from a repository).
 
 ## Project Guidelines
-The application contains GiftTrackerApp, which contains the core application logic, and GiftTrackerApp.Tests, which houses comprehensive unit tests to verify each component’s functionality.
+The application contains `GiftTrackerApp`, which contains the core application logic, and `GiftTrackerApp.Tests`, which houses comprehensive unit tests to verify each component’s functionality.
 
 ### GiftTrackerApp
 
