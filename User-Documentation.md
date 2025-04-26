@@ -30,7 +30,7 @@ After select or enter the user, you’ll see:
 
 Enter the number of the action you want to perform.
 
-> _All actions pause after completion—press any key to continue—then the console is cleared and the main menu is shown again._
+> _Actions are paused after completion—press any key to continue—then the console is cleared and the main menu is shown again._
 
 ## Features
 1. **Add**  
