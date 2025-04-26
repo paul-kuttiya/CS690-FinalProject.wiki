@@ -7,10 +7,11 @@ After navigate to the root folder; ie `GiftTrackerApp` and run the program with 
 
 ## User Profiles
 - At launch, if no user available, the program will prompt to create a new user.
-![1](https://github.com/user-attachments/assets/2f66ff27-27bb-4e4f-9bc0-61193cde0455)
-- At launch, any existing user files (`*.txt`) in `Data/` are listed by number.  
-- Enter the number to select a profile, or press **Enter** to create a new one.  
 - New profiles are saved to `Data/<username>.txt` (username is lower-cased).
+![1](https://github.com/user-attachments/assets/2f66ff27-27bb-4e4f-9bc0-61193cde0455)
+- At launch if there are any existing users; they are listed by number, or press **Enter** to create a new one
+![2](https://github.com/user-attachments/assets/a7ed4550-016e-4b42-93f6-464722a23c4d)
+![3](https://github.com/user-attachments/assets/dc040238-882d-48cc-9ea3-f8059f248e0d)
 
 ## Main Menu
 
