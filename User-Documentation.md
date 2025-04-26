@@ -26,7 +26,7 @@ After select the user, you’ll see:
 6. Summary
 7. Quit
 ```
-![4](https://github.com/user-attachments/assets/20981019-01d9-4cdf-996d-898a6dd6b891)
+![4](https://github.com/user-attachments/assets/3e2b6d8c-928a-4e62-82f4-585a7473cbd4)
 
 Enter the number of the action you want to perform.
 
