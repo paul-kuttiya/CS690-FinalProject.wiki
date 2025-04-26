@@ -3,7 +3,7 @@
 - GiftTrackerApp is a CLI-based application built with .NET that manages gift ideas and transactions.
 - Requires .NET 6.0 SDK (or later), a command-line environment, and Git (if deploying from a repository).
 
-## Deployment Steps
+## Development Steps
 
 - Clone the repository from the designated Git server.
 - Open a terminal and navigate to the repository folder.
@@ -12,25 +12,23 @@
 - Run `dotnet build` to build the project.
 - Change directory to the project folder (e.g., `cd GiftTrackerApp`).
 - Run `dotnet run` to start the application.
-- Verify that the application shows the initial prompt: "Enter User Name or type \"Quit\" to exit:".
+- Verify that the application has features in [User Documentation](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/User-Documentation)
 - Create a branch for updated code.
 - Push and make a PR.
-- Once the PR is reviewed and approved, merged in to main.
-- CI/CD will pick up the changes and auto release.
+- Once CI check passes from branch, the PR is reviewed and approved, merged in to main.
+- CI/CD workflows from main branch will pick up the changes and auto release.
 
 ## Configuration
 
 - A `Data` folder is created automatically by the application to store user data files.
-- Review and modify file paths or configuration settings (if needed) before deployment.
-- Make sure that the deployment environment has proper read/write permissions for the `Data` folder.
+- If create manually, review and modify file paths or configuration settings (if needed).
+- Make sure that it has proper read/write permissions for the `Data` folder.
 
 ## Troubleshooting and Rollback
 
 - Confirm that the correct .NET SDK version is installed.
 - Ensure that file and folder permissions allow write access.
 - Review console logs for nullability warnings or runtime errors.
-- If issues occur, roll back to a previous stable version using version control.
-- Update internal documentation and changelog for any fixes applied.
+- If issues occur, create a new PR to resolve issues or create a reverted PR from a stable release to apply the fix.
+- Update internal documentation and changelog.
 
-## Notes
-- Future automation, such as CI/CD scripts, may be introduced to streamline deployment.
