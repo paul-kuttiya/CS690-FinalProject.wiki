@@ -106,7 +106,7 @@ To contribute:
 
 To monitor and report issues, please refer to the repository’s GitHub Issues page:
 
-1. Navigate to the **Issues** tab at `https://github.com/paul-kuttiya/CS690-FinalProject/issues`.
+1. Navigate to the **Issues** tab at (issues)[https://github.com/paul-kuttiya/CS690-FinalProject/issues].
 2. Review existing open issues filtered by labels such as **bug**, **enhancement**, or **proposal**.
 3. To report a new bug or request a feature:
    - Click **New Issue**.
