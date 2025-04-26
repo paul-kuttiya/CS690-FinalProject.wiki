@@ -14,7 +14,7 @@ After navigate to the root folder; ie `GiftTrackerApp` and run the program with 
 
 ## Main Menu
 
-After select the user, you’ll see:
+After select or enter the user, you’ll see:
 
 ```
 --- Gift Tracker for <username> ---
