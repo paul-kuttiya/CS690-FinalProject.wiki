@@ -98,7 +98,7 @@ To contribute:
 ## Troubleshooting and Rollback
 
 - Confirm that the correct .NET SDK version is installed.
-- Make sure that file and folder permissions allow write access.
+- Verify that file and folder permissions allow write access.
 - Review console logs for nullability warnings or runtime errors.
 - If issues occur, create a new PR to resolve issues or create a reverted PR from a stable release to revert the changes.
 - Update internal documentation and changelog.
