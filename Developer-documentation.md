@@ -96,12 +96,11 @@ To contribute:
 - Make sure that it has proper read/write permissions for the `Data` folder.
 
 ## Troubleshooting and Rollback
-
-- Confirm that the correct .NET SDK version is installed.
-- Verify that file and folder permissions allow write access.
-- Review console logs for nullability warnings or runtime errors.
-- If issues occur, create a new PR to resolve issues or create a reverted PR from a stable release to revert the changes.
-- Update internal documentation and changelog.
+- Confirm that the correct .NET SDK version is installed.  
+- Verify that file and folder permissions allow write access.  
+- Review console logs for nullability warnings and runtime errors.  
+- If issues persist, open a new pull request to address them or revert the changes by creating a PR against a stable release.  
+- Update the documentation, if applicable.
 
 ## Open Issues and Bug Reporting
 
