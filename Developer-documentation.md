@@ -70,23 +70,24 @@ Mirrors the structure of the main project to provide targeted validation of each
 To contribute:
 
 1. Review the project guidelines, file organization, testing conventions from the above and [User Documentation](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/User-Documentation)
-2. Create a new feature branch from `main`:
+2. Visit [deployment documentation](https://github.com/paul-kuttiya/CS690-FinalProject/wiki/Deployment-documentation) to find the latest release and review the deployment guidelines.
+3. Create a new feature branch from `main`:
    ```bash
    git checkout -b feature/your-feature
    ```
-3. Implement your changes in the appropriate project folders (e.g., Models, Repositories, Services) and add or update corresponding unit tests.
-4. Open your preferred IDE (Visual Studio or VS Code) and verify functionality locally.
-5. Commit your changes with clear, descriptive messages:
+4. Implement your changes in the appropriate project folders (e.g., Models, Repositories, Services) and add or update corresponding unit tests.
+5. Open your preferred IDE (Visual Studio or VS Code) and verify functionality locally.
+6. Commit your changes with clear, descriptive messages:
    ```bash
    git add .
    git commit -m "Add feature: your description"
    ```
-6. Push the feature branch to the remote repository:
+7. Push the feature branch to the remote repository:
    ```bash
    git push origin feature/your-feature
    ```
-7. Open a pull request against `main` and request review. Once all CI checks pass and reviews are complete, merge into `main`.
-8. Upon merge, CI/CD workflows will automatically package and release the updated version of the application.
+8. Open a pull request against `main` and request review. Once all CI checks pass and reviews are complete, merge into `main`.
+9. Upon merge, CI/CD workflows will automatically package and release the updated version of the application.
 
 ## Configuration
 
